@@ -3,5 +3,5 @@ def safe_divide(a, b):
     return a / b
 
 def get_second_element(items):
-    # BUG: Off-by-one error, tries to access index 2 instead of 1
-    return items[2]
+    # The second element is at index 1
+    return items[1]
